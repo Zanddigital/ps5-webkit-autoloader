@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".3" stop-color="#aebbd2"/><stop offset=".55" stop-color="#fff"/><stop offset=".8" stop-color="#61799e"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="e" x2="0" y2="1"><stop stop-color="#b9ffff"/><stop offset=".4" stop-color="#087dff"/><stop offset=".7" stop-color="#0035bd"/><stop offset="1" stop-color="#00dfff"/></linearGradient>
+<radialGradient id="b"><stop stop-color="#10234a"/><stop offset="1" stop-color="#02050d"/></radialGradient>
+<filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="17" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1024" height="1024" rx="100" fill="url(#b)"/>
+<g opacity=".6" stroke="#075eff" stroke-width="13" fill="none"><path d="M0 180 180 0M844 1024 1024 844M0 844 180 1024M844 0 1024 180"/></g>
+<g filter="url(#g)" stroke="url(#e)" stroke-width="30" stroke-linejoin="bevel">
+<path d="M142 280H585L480 405H320L235 620H585L500 744H105L245 405H105Z" fill="url(#c)"/>
+<path d="M610 280H790Q915 280 915 410V615Q915 744 790 744H565L650 620H770Q800 620 800 585V445Q800 405 760 405H565Z" fill="url(#c)"/></g>
+<path d="M82 820H942" stroke="#087dff" stroke-width="8" filter="url(#g)"/>
+<text x="512" y="920" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="72" font-weight="900" font-style="italic" letter-spacing="3" fill="#fff">ZAND DIGITAL</text></svg>
