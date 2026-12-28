@@ -2,6 +2,9 @@ name: Release On-Demand
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - zanddigital-v0.9.0-branding
 
 jobs:
   build-linux:
